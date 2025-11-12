@@ -1,0 +1,79 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Volume2, Star, ArrowRight } from "lucide-react";
+
+export default function PhonicsForestGame() {
+  return (
+    <div className="grid gap-6 p-6">
+      {/* Welcome Screen */}
+      <Card className="bg-green-100 shadow-xl rounded-2xl p-6">
+        <CardContent className="text-center space-y-4">
+          <h1 className="text-4xl font-bold">🌲 Phonics Forest Adventure</h1>
+          <p className="text-lg">Let’s learn letter sounds together!</p>
+          <Button className="text-xl px-6 py-2">Start Game</Button>
+        </CardContent>
+      </Card>
+
+      {/* Level 1: Sound Safari */}
+      <Card className="bg-yellow-100 rounded-2xl shadow-lg p-6">
+        <CardContent>
+          <h2 className="text-2xl font-semibold mb-4">Level 1: Sound Safari</h2>
+          <p className="mb-2">Tap the letter to hear the sound, then pick the matching object!</p>
+          <div className="grid grid-cols-3 gap-4">
+            <Button className="bg-white shadow p-4 text-xl">A <Volume2 /></Button>
+            <Button className="bg-white shadow p-4 text-xl">B <Volume2 /></Button>
+            <Button className="bg-white shadow p-4 text-xl">C <Volume2 /></Button>
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Level 2: Tracing Tree */}
+      <Card className="bg-blue-100 rounded-2xl shadow-lg p-6">
+        <CardContent>
+          <h2 className="text-2xl font-semibold mb-4">Level 2: Tracing Tree</h2>
+          <p>Trace the letter along the guide shown below!</p>
+          <div className="border-2 border-dashed h-32 mt-4 rounded bg-white flex items-center justify-center text-3xl">
+            Trace: A
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Level 3: Sound Sorting */}
+      <Card className="bg-pink-100 rounded-2xl shadow-lg p-6">
+        <CardContent>
+          <h2 className="text-2xl font-semibold mb-4">Level 3: Sound Sorting</h2>
+          <p>Drag the correct item to the basket that matches its starting sound.</p>
+          <div className="grid grid-cols-2 gap-4 mt-4">
+            <div className="p-4 border rounded bg-white">🍎 Apple</div>
+            <div className="p-4 border rounded bg-white">🐝 Bee</div>
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Level 4: Storytime Challenge */}
+      <Card className="bg-purple-100 rounded-2xl shadow-lg p-6">
+        <CardContent>
+          <h2 className="text-2xl font-semibold mb-4">Level 4: Storytime Challenge</h2>
+          <p>Listen to the story and recall the correct order of sounds!</p>
+          <Button className="mt-4">Play Story <Volume2 /></Button>
+          <p className="mt-4">Click the pictures in the order you heard them.</p>
+        </CardContent>
+      </Card>
+
+      {/* Level 5: Forest Finale */}
+      <Card className="bg-orange-100 rounded-2xl shadow-lg p-6">
+        <CardContent className="text-center">
+          <h2 className="text-2xl font-semibold">🎉 Forest Finale</h2>
+          <p>You’ve completed the Phonics Forest Adventure!</p>
+          <div className="flex justify-center mt-4">
+            <Star className="text-yellow-500 w-8 h-8" />
+            <Star className="text-yellow-500 w-8 h-8" />
+            <Star className="text-yellow-500 w-8 h-8" />
+          </div>
+          <Button className="mt-4">Play Again <ArrowRight /></Button>
+        </CardContent>
+      </Card>
+    </div>
+  );
+}
+
